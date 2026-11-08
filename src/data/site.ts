@@ -7,6 +7,7 @@ export const site = {
   gamertag: 'litemoa1',
   version: '26.3',
   discord: 'https://discord.gg/UyKV4BDxBR',
+  map: 'https://litemoamap.n1e.net/',
   x: 'https://x.com/litemoa',
   youtube: 'https://www.youtube.com/channel/UC_p9eD-ZmbDRSJ5HsvDqcoQ?sub_confirmation=1',
 };
@@ -16,4 +17,5 @@ export const navigation = [
   { href: '/wiki/start/', label: 'はじめる' },
   { href: '/wiki/', label: 'Wiki' },
   { href: '/news/', label: 'お知らせ' },
+  { href: site.map, label: 'マップ' },
 ];

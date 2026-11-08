@@ -14,7 +14,6 @@ for (const file of html) {
     const found = existsSync(target) && (statSync(target).isFile() || existsSync(path.join(target, 'index.html')));
     if (!found) errors.push(`${file.pathname}: missing ${href}`);
   }
-  if (/litemoamap\.n1e\.net/.test(content)) errors.push(`${file.pathname}: stopped map link remains`);
 }
 const search = readFileSync(new URL('search/index.html', root), 'utf8');
 for (const term of ['data-search-entry', 'liteplay.n1e.net', 'data-site-search', '参加方法']) if (!search.includes(term)) errors.push(`search index missing ${term}`);

@@ -35,7 +35,7 @@ Cloudflare側に`NODE_VERSION`が設定されている場合は、こちらも`2
 - `/search/`：日本語の本文検索。JavaScriptなしでは全コンテンツのリンク一覧。
 - `404.html`：共通404。配信環境でも未知のURLがHTTP404になることを確認してください。
 
-停止中のマップへの導線は掲載していません。
+マップは共通ナビとフッターから `https://litemoamap.n1e.net/` に案内します。URLは `src/data/site.ts` で管理します。
 
 ## 編集場所
 
