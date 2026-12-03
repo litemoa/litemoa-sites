@@ -1,9 +1,15 @@
-<aside class="external-panel ad-panel" aria-label="広告">
+---
+import { adSource } from '../data/ads';
+interface Props { placement?: 'footer' | 'home'; }
+const { placement = 'footer' } = Astro.props;
+const source = adSource(placement);
+---
+{source && <aside class="external-panel ad-panel" aria-label="広告" data-ad-placement={placement}>
   <p>広告</p>
   <div class="ad-content">
     <!-- admax -->
-    <script is:inline src="https://adm.shinobi.jp/o/3c0f3055576e375f9155694a93a52057"></script>
+    <script is:inline src={source}></script>
     <!-- admax -->
   </div>
   <noscript><p>広告の読み込みにはJavaScriptが必要です。</p></noscript>
-</aside>
+</aside>}

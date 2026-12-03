@@ -4,15 +4,15 @@ import AdSlot from './AdSlot.astro';
 ---
 <footer class="site-footer">
   <div class="footer-content">
-    <a class="footer-brand" href="/">{site.name} / {site.shortName}</a>
+    <div class="footer-top"><div><a class="footer-brand" href="/">{site.shortName}<span>{site.name}</span></a><p class="footer-about">経済を通じて、人とつながる生活鯖。</p></div>
     <nav aria-label="フッターナビゲーション">
       <a href="/wiki/start/">スターターガイド</a><a href="/wiki/">Wiki</a><a href="/search/">検索</a><a href="/news/">お知らせ</a>
       <a href="/wiki/rules/">利用規約</a><a href="/wiki/policy/">プライバシー</a>
       <a href={site.map}>マップ</a>
       <a href={site.discord}>Discord</a><a href={site.x}>X</a>
     </nav>
+    </div>
     <AdSlot />
-    <p lang="en">Not an official Minecraft product. Not approved by or associated with Mojang.</p>
-    <p>© 2026 Litemoa Server / Litemoa / N1E Lab</p>
+    <div class="footer-legal"><p>© 2026 Litemoa Server / Litemoa / N1E Lab</p><p lang="en">Not an official Minecraft product. Not approved by or associated with Mojang.</p></div>
   </div>
 </footer>

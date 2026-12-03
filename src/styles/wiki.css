@@ -34,7 +34,13 @@
 header.header { border-bottom: 1px solid var(--line); box-shadow: none; padding-inline-end: var(--sl-nav-pad-x); }
 .sidebar-content a[aria-current='page'], .sidebar-content a[aria-current='page']:hover, .sidebar-content a[aria-current='page']:focus { color: var(--accent); background: var(--accent-low); border-inline-start: 3px solid var(--accent); border-radius: var(--radius); font-weight: 700; }
 .sl-markdown-content { font-size: 1rem; line-height: 1.85; }
-.sl-markdown-content a:not(.wiki-quick-card) { text-decoration: underline; text-underline-offset: .2em; }
+.content-panel h1 { font-family: var(--font-heading); line-height: 1.5; }
+.wiki-start { padding: 1.5rem; border-left: 3px solid var(--accent); background: var(--accent-low); margin-bottom: 2rem; }
+.wiki-start .wiki-start-label { color: var(--accent); font-size: .875rem; margin: 0 0 .5rem; }
+.wiki-start > strong { display: block; font-family: var(--font-heading); font-size: 1.5rem; }
+.wiki-start p { margin: .5rem 0; }
+.wiki-start > a { display: inline-flex; min-height: 2.75rem; align-items: center; font-weight: 600; }
+.sl-markdown-content a { text-decoration: underline; text-underline-offset: .2em; }
 .sl-markdown-content h2 { margin-top: 2.5rem; padding-bottom: .5rem; border-bottom: 1px solid var(--line); font-size: 1.5rem; }
 .sl-markdown-content h3 { font-size: 1.25rem; }
 .sl-markdown-content table { display: block; width: 100%; overflow-x: auto; border-collapse: collapse; }
@@ -46,13 +52,6 @@ header.header { border-bottom: 1px solid var(--line); box-shadow: none; padding-
 .sl-markdown-content .connection-info { margin-block: 1.5rem; }
 .sl-markdown-content .connection-value code { padding: .25rem 0; border: 0; background: none; font-size: 1rem; }
 .sl-markdown-content .participation-note p, .sl-markdown-content .copy-status, .sl-markdown-content .copy-help { margin-top: .5rem; }
-.wiki-quick-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 1.5rem; }
-.wiki-quick-card { padding: 1.25rem 0; border-top: 1px solid var(--line); color: var(--accent); display: grid; gap: .375rem; }
-.wiki-quick-card strong { text-decoration: underline; text-underline-offset: .2em; font-size: 1.0625rem; }
-.wiki-quick-card small { font-size: .875rem; color: var(--muted); }
-.wiki-help-note { border-inline-start: 3px solid var(--accent); background: var(--accent-low); padding: 1rem; margin-top: 2rem; border-radius: var(--radius); }
-.wiki-help-note strong { display: block; }
-.wiki-help-note p { margin: .375rem 0 0; }
 .site-footer { margin-top: 3rem; }
 .site-footer .footer-content { width: min(calc(100% - 2rem), var(--shell)); }
 @media (max-width: 49.99rem) {
@@ -62,7 +61,6 @@ header.header { border-bottom: 1px solid var(--line); box-shadow: none; padding-
 }
 @media (max-width: 38rem) {
   :root { --sl-nav-height: 8rem; }
-  .wiki-quick-grid { grid-template-columns: 1fr; }
   .guide-site-nav { gap: .5rem; }
   .guide-site-nav a { font-size: .8125rem; }
   .guide-header .brand strong { font-size: .875rem; }

@@ -1,0 +1,27 @@
+name: サイトの不具合
+description: 表示崩れ・リンク切れ・案内の誤りを報告する
+title: '[サイト] '
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ゲーム内の相談は公式サイトのDiscordからお願いします。
+        この報告は公開されます。パスワード、認証コード、IPアドレスなどの個人情報は記載しないでください。
+  - type: input
+    id: page
+    attributes:
+      label: 問題のページURL
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 起きたことと再現手順
+      description: 期待した動作と、実際に起きたことを教えてください。
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: 端末・ブラウザー
+      placeholder: 例：Android / Chrome

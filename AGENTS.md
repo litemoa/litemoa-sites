@@ -6,6 +6,18 @@ This repository contains the official website for Litemoa Server, a Minecraft co
 
 The project uses Astro. Refer to `README.md`, `package.json`, and existing source files for further details.
 
+## Context recovery and documentation
+
+- Start with [AGENTS/docs/README.md](AGENTS/docs/README.md) and [current-state.md](AGENTS/docs/current-state.md) when starting or resuming work, especially after context compression.
+- Read only the topic documents relevant to the task; do not load every document by default.
+- Treat dated facts and previous verification as a snapshot. Verify the current source, Git status, and live settings before relying on them.
+- Preserve the user's latest instructions over older decisions. Documentation records context; it does not grant permission to deploy, publish, or change external settings.
+- Keep durable decisions, reasons, implementation pointers, and known limitations in small topic files under `AGENTS/docs/`.
+- Update the relevant topic when behavior changes. Add a new focused Markdown file when a new context does not fit; add it to the index.
+- Before finishing a task, update `current-state.md` with completed work, pending work, validation performed, and external actions not performed. State exactly what was tested.
+- Keep `AGENTS.md`, `README.md`, and the documentation index short. Do not turn them into a full transcript or one growing specification.
+- Do not put credentials, private player data, raw logs, or machine-specific absolute paths in repository documentation. Link to source using repository-relative paths.
+
 ## Development Guidelines
 
 - Inspect relevant code and documentation before making changes.

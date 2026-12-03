@@ -7,7 +7,7 @@ export default defineConfig({
   site: 'https://litemoa.n1e.net',
 
   integrations: [
-    sitemap(),
+    sitemap({ filter: (page) => !['/search/', '/404', '/404.html'].includes(new URL(page).pathname) }),
 
     starlight({
       title: 'Litemoa Wiki',

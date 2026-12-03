@@ -11,12 +11,13 @@ const formatDate = (date: Date) =>
     year: 'numeric',
     month: '2-digit',
     day: '2-digit',
+    timeZone: 'Asia/Tokyo',
   }).format(date);
 ---
 
 <SiteLayout
-  title="NEWS"
-  description="Litemoa Server（リテ鯖）の公式NEWS。サイト更新、メンテナンス、イベントなどのお知らせを掲載します。"
+  title="お知らせ"
+  description="リテ鯖の公開状況・メンテナンス・アップデートのお知らせ。"
 >
   <section class="news-page">
     <div class="shell">
@@ -35,7 +36,6 @@ const formatDate = (date: Date) =>
               </time>
               <span class="news-category">{item.data.category}</span>
               <strong>{item.data.title}</strong>
-              <span class="news-arrow" aria-hidden="true">→</span>
             </a>
           ))
         ) : (

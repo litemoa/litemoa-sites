@@ -11,7 +11,7 @@ const entries = [
   ...news.filter(entry => !entry.data.draft).sort((a,b) => b.data.publishedAt.getTime() - a.data.publishedAt.getTime()).map(entry => ({ title: entry.data.title, description: entry.data.description, href: `/news/${entry.id}/`, body: plain(entry.body || '') })),
 ];
 ---
-<SiteLayout title="サイト内検索" description="リテ鯖の参加方法・利用規約・ガイド・お知らせを検索できます。">
+<SiteLayout title="サイト内検索" description="リテ鯖の参加方法・利用規約・ガイド・お知らせを検索できます。" noindex>
   <section class="news-page"><div class="shell news-article-shell">
     <h1>サイト内検索</h1>
     <form class="search-form" role="search" action="/search/" method="get" data-site-search>

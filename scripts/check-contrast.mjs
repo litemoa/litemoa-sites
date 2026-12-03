@@ -6,9 +6,10 @@ const luminance = hex => {
   return c[0] * .2126 + c[1] * .7152 + c[2] * .0722;
 };
 let failed = false;
+const sharedColors = Object.fromEntries([...blocks[0][2].matchAll(/--([\w-]+):\s*(#[a-f\d]{6})/gi)].map(([, k, v]) => [k,v]));
 for (const [, theme, body] of blocks) {
-  const colors = Object.fromEntries([...body.matchAll(/--([\w-]+):\s*(#[a-f\d]{6})/gi)].map(([, k, v]) => [k,v]));
-  const pairs = [['accent-text', 'accent', 4.5]];
+  const colors = { ...sharedColors, ...Object.fromEntries([...body.matchAll(/--([\w-]+):\s*(#[a-f\d]{6})/gi)].map(([, k, v]) => [k,v])) };
+  const pairs = [['accent-text', 'accent', 4.5], ['hero-text','hero-bg',4.5], ['hero-muted','hero-bg',4.5], ['hero-bg','hero-text',4.5], ['hero-line','hero-bg',3]];
   for (const bg of ['bg', 'surface', 'surface-2', 'accent-low']) {
     for (const fg of ['text', 'muted', 'accent']) pairs.push([fg, bg, 4.5]);
     for (const fg of ['control-line', 'focus']) pairs.push([fg, bg, 3]);

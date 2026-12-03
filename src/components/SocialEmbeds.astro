@@ -3,13 +3,13 @@ import { site } from '../data/site';
 ---
 <section class="section community-section" id="community" aria-labelledby="community-title">
   <div class="shell community-layout">
-    <div><h2 id="community-title">ゲームの外でも。</h2><p>Discordで話す。Xで近況を見る。</p></div>
+    <div><p class="eyebrow">ゲームの外でも</p><h2 id="community-title">続きは、Discordで。</h2><p>参加の相談も、遊んだ日のひと言も。</p></div>
     <div>
-      <div class="community-links"><a href={site.discord}>Discordに参加 →</a><a href={site.x}>X · @litemoa →</a></div>
+      <div class="community-links"><a class="primary-button" href={site.discord}>Discordに参加</a><a href={site.x}>X · @litemoa</a></div>
       <details class="external-panel" data-community-panel>
-        <summary>Discord・Xの埋め込みを表示</summary>
-        <p>開くとDiscordとXに接続します。表示されない場合は上のリンクから確認できます。</p>
-        <div class="social-embed-grid"><div data-discord-content></div><div data-x-content></div></div>
+        <summary>Discordの埋め込みを表示</summary>
+        <p>開くとDiscordに接続します。表示されない場合は上のリンクから確認できます。</p>
+        <div data-discord-content></div>
         <noscript><p>埋め込みの読み込みにはJavaScriptが必要です。</p></noscript>
       </details>
     </div>
@@ -26,13 +26,6 @@ import { site } from '../data/site';
       discord.title = 'Litemoa Server Discord'; discord.width = '350'; discord.height = '500';
       discord.setAttribute('sandbox', 'allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts');
       panel.querySelector('[data-discord-content]')?.append(discord);
-      const timeline = document.createElement('a');
-      timeline.className = 'twitter-timeline'; timeline.dataset.height = '500'; timeline.dataset.theme = theme;
-      timeline.href = 'https://x.com/litemoa'; timeline.textContent = '@litemoa の投稿をXで見る';
-      panel.querySelector('[data-x-content]')?.append(timeline);
-      if (!document.querySelector('script[data-x-widget]')) {
-        const script = document.createElement('script'); script.src = 'https://platform.x.com/widgets.js'; script.async = true; script.dataset.xWidget = ''; document.body.append(script);
-      }
     });
   });
 </script>

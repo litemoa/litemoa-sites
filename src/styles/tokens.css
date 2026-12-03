@@ -1,7 +1,7 @@
 :root,
 :root[data-theme='light'] {
   color-scheme: light;
-  --bg: #faf9f5;
+  --bg: #f7f8f5;
   --surface: #ffffff;
   --surface-2: #eeeee7;
   --text: #232923;
@@ -15,6 +15,11 @@
   --radius: .25rem;
   --shell: 72rem;
   --font-body: -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Yu Gothic UI', Meiryo, sans-serif;
+  --font-heading: 'Yu Mincho', 'Hiragino Mincho ProN', 'Noto Serif CJK JP', serif;
+  --hero-bg: #153c2e;
+  --hero-text: #f8f6e9;
+  --hero-muted: #d2dfd3;
+  --hero-line: #8ba792;
 }
 :root[data-theme='dark'] {
   color-scheme: dark;

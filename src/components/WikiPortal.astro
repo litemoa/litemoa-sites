@@ -2,14 +2,12 @@
 import { site } from '../data/site';
 ---
 <div class="game-wiki-portal">
-  <p>参加の準備は<a href="/wiki/start/">スターターガイド</a>から。遊び始めてからの操作は、遊び方とコマンド一覧で探せます。</p>
+  <div class="wiki-start"><p class="wiki-start-label">はじめての方へ</p><strong>接続から、最初の一日まで。</strong><p>ロビーでの操作、拠点やお店づくりの準備を順番に。</p><a href="/wiki/start/">スターターガイドを読む</a></div>
   <nav aria-label="Wikiの記事">
-    <h2>はじめる</h2>
-    <ul><li><a href="/wiki/start/">スターターガイド</a></li><li><a href="/wiki/join/">Java版・統合版の参加方法</a></li></ul>
-    <h2>暮らしと操作</h2>
-    <ul><li><a href="/wiki/play/">サーバーの遊び方</a> — 売買・ショップ・保護・移動</li><li><a href="/wiki/commands/">コマンド一覧</a></li></ul>
-    <h2>ルールとお知らせ</h2>
-    <ul><li><a href="/wiki/rules/">利用規約</a></li><li><a href="/wiki/policy/">プライバシーポリシー</a></li><li><a href="/news/">お知らせ</a></li></ul>
+    <h2>遊んでいるときに</h2>
+    <ul><li><a href="/wiki/play/">サーバーの遊び方</a>：売買・ショップ・保護・移動</li><li><a href="/wiki/commands/">コマンド一覧</a>：構文と使用例</li><li><a href={site.map}>ワールドマップ</a>：BlueMapを開く</li></ul>
+    <h2>参加方法とルール</h2>
+    <ul><li><a href="/wiki/join/">Java版・統合版の参加方法</a></li><li><a href="/wiki/rules/">利用規約</a></li><li><a href="/wiki/policy/">プライバシーポリシー</a></li><li><a href="/news/">お知らせ</a></li></ul>
   </nav>
   <p>解決しないときは<a href={site.discord}>Discordで相談</a>してください。</p>
 </div>

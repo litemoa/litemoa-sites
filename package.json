@@ -2,6 +2,16 @@
   "name": "litemoa-web",
   "type": "module",
   "version": "1.0.0",
+  "private": true,
+  "description": "リテ鯖（Litemoa）の公式サイト・スターターガイド・Wiki。AstroとStarlightによる静的サイト。",
+  "homepage": "https://litemoa.n1e.net/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/litemoa/litemoa-sites.git"
+  },
+  "bugs": {
+    "url": "https://github.com/litemoa/litemoa-sites/issues"
+  },
   "engines": {
     "node": ">=22.22.0"
   },
