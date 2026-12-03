@@ -28,7 +28,10 @@ html:not([data-enhanced]) .theme-control { display: none; }
 .external-panel iframe { display: block; width: 100%; max-width: 100%; border: 0; }
 .ad-panel { width: 100%; max-width: 25rem; padding-block: 1rem; }
 .ad-content { width: 100%; min-height: 250px; max-width: 100%; overflow-x: auto; }
-.home-ad { margin-block: 2rem; }
+.banner-ad { margin-block: 2rem; min-width: 0; max-width: 100%; }
+.banner-ad .ad-panel { max-width: 100%; margin-inline: auto; }
+.banner-ad .ad-content { min-height: 90px; }
+.banner-ad .ad-content iframe { width: 728px; max-width: none; margin-inline: auto; }
 .site-footer { margin-top: 0; padding: 3rem 0 1.5rem; background: var(--hero-bg); color: var(--hero-muted); }
 .footer-content { width: min(calc(100% - 2.5rem), var(--shell)); margin-inline: auto; }
 .footer-top { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }

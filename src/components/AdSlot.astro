@@ -6,7 +6,7 @@ const source = adSource(placement);
 ---
 {source && <aside class="external-panel ad-panel" aria-label="広告" data-ad-placement={placement}>
   <p>広告</p>
-  <div class="ad-content">
+  <div class="ad-content" tabindex={placement === 'home' ? '0' : undefined} role={placement === 'home' ? 'region' : undefined} aria-label={placement === 'home' ? '横長広告。画面幅が狭い場合は横にスクロールできます' : undefined}>
     <!-- admax -->
     <script is:inline src={source}></script>
     <!-- admax -->

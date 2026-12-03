@@ -1,11 +1,15 @@
 ---
 import { site } from '../data/site';
+import WikiTopics from './WikiTopics.astro';
 ---
 <div class="game-wiki-portal">
   <div class="wiki-start"><p class="wiki-start-label">はじめての方へ</p><strong>接続から、最初の一日まで。</strong><p>ロビーでの操作、拠点やお店づくりの準備を順番に。</p><a href="/wiki/start/">スターターガイドを読む</a></div>
   <nav aria-label="Wikiの記事">
-    <h2>遊んでいるときに</h2>
-    <ul><li><a href="/wiki/play/">サーバーの遊び方</a>：売買・ショップ・保護・移動</li><li><a href="/wiki/commands/">コマンド一覧</a>：構文と使用例</li><li><a href={site.map}>ワールドマップ</a>：BlueMapを開く</li></ul>
+    <h2>暮らしのガイド</h2>
+  </nav>
+  <WikiTopics />
+  <nav aria-label="一覧と参加案内">
+    <ul class="wiki-reference"><li><a href="/wiki/play/">遊び方を通して読む</a></li><li><a href="/wiki/commands/">コマンド一覧</a></li><li><a href={site.map}>ワールドマップ</a></li></ul>
     <h2>参加方法とルール</h2>
     <ul><li><a href="/wiki/join/">Java版・統合版の参加方法</a></li><li><a href="/wiki/rules/">利用規約</a></li><li><a href="/wiki/policy/">プライバシーポリシー</a></li><li><a href="/news/">お知らせ</a></li></ul>
   </nav>

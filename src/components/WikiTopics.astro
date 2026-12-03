@@ -1,0 +1,22 @@
+---
+const { commands = false } = Astro.props;
+const topics = commands ? [
+  ['メニューを開く', '/wiki/commands/#メニューワールド移動'],
+  ['ショップ', '/wiki/commands/#ショップ'],
+  ['土地を保護する', '/wiki/commands/#土地保護'],
+  ['容器をロックする', '/wiki/commands/#容器ドアなどの個別ロック'],
+  ['Home・移動申請', '/wiki/commands/#home移動申請'],
+  ['ワープスポット', '/wiki/commands/#ワープスポット'],
+] : [
+  ['材料を集める', '/wiki/play/#材料を集め暮らす場所を探す'],
+  ['所持金・送金', '/wiki/play/#所持金を確認する送金する'],
+  ['お店を使う・つくる', '/wiki/play/#お店で売り買いする'],
+  ['土地・持ち物を守る', '/wiki/play/#土地と持ち物を守る'],
+  ['Home・ワープ', '/wiki/play/#homeワープ移動申請'],
+  ['操作に困ったとき', '/wiki/play/#操作を探す相談する'],
+];
+---
+<nav class="wiki-topics" aria-label={commands ? '用途別のコマンド' : 'やりたいことから探す'}>
+  <p>{commands ? '用途から探す' : 'やりたいことから探す'}</p>
+  <ul>{topics.map(([label, href]) => <li><a href={href}>{label}</a></li>)}</ul>
+</nav>

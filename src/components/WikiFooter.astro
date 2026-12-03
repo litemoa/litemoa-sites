@@ -1,8 +1,12 @@
 ---
 import Default from '@astrojs/starlight/components/Footer.astro';
 import SiteFooter from './SiteFooter.astro';
+import AdSlot from './AdSlot.astro';
+const showBanner = ['/wiki/play/', '/wiki/commands/'].includes(Astro.url.pathname);
 ---
 
 <Default {...Astro.props} />
+
+{showBanner && <div class="banner-ad"><AdSlot placement="home" /></div>}
 
 <SiteFooter />

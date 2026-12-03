@@ -79,6 +79,11 @@ export default defineConfig({
           label: '暮らしと操作',
           items: [
             { label: 'サーバーの遊び方', slug: 'wiki/play' },
+            { label: '採集・拠点づくり', link: '/wiki/play/#材料を集め暮らす場所を探す' },
+            { label: '所持金・送金', link: '/wiki/play/#所持金を確認する送金する' },
+            { label: 'ショップ', link: '/wiki/play/#お店で売り買いする' },
+            { label: '土地・持ち物の保護', link: '/wiki/play/#土地と持ち物を守る' },
+            { label: 'Home・ワープ', link: '/wiki/play/#homeワープ移動申請' },
             { label: 'コマンド一覧', slug: 'wiki/commands' },
           ],
         },
