@@ -15,7 +15,7 @@
   --radius: .25rem;
   --shell: 72rem;
   --font-body: -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Yu Gothic UI', Meiryo, sans-serif;
-  --font-heading: 'Yu Mincho', 'Hiragino Mincho ProN', 'Noto Serif CJK JP', serif;
+  --font-heading: var(--font-body);
   --hero-bg: #153c2e;
   --hero-text: #f8f6e9;
   --hero-muted: #d2dfd3;

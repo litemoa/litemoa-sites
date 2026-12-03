@@ -14,11 +14,20 @@
 | [ムニカサーバー](https://munikasvr.net/) | 遊びの紹介と参加の入口を区別する | 生活の紹介、NEWS、地図、FAQ、Discordの順に役割を整理 |
 | [整地鯖・はじめての方へ](https://www.seichi.network/helloworld) | 初参加に必要な案内を独立させる | 手順はスターターへ集約。トップにコマンド一覧を貼り並べない |
 | [NN/g：How Users Read on the Web](https://www.nngroup.com/articles/how-users-read-on-the-web/) | 短く、見出しで拾えて、誇張しない文章 | 重複する紹介や基本情報ボックスを整理。商う・つくる・暮らすという具体的な行動へ |
-| [web.dev：Typography](https://web.dev/learn/design/typography/) | 文字の階層と画面幅に合う読みやすさ | 見出しはシステム明朝、操作や本文はシステムゴシック。Webフォント通信は追加しない |
+| [web.dev：Typography](https://web.dev/learn/design/typography/) | 文字の階層と画面幅に合う読みやすさ | 見出し・操作・本文はシステムゴシックに統一。Webフォント通信は追加しない |
 | [web.dev：CLS](https://web.dev/articles/optimize-cls/) | 画像・広告の領域を先に確保する | 画像の寸法・優先読み込みを指定。広告の高さを予約し、未設定枠は非表示 |
 | [Google：検索の基本](https://developers.google.com/search/docs/essentials) | 利用者に役立つ信頼できる内容 | 架空の実績・機能やキーワードの水増しを避ける。内部リンク・検索向け設定を維持 |
 
 調査先のイベント・ゲーム機能・稼働数をリテ鯖の仕様へ取り込んだわけではない。
+
+### 追加で確認した生活鯖・SMP系サイト
+
+2026-12-03に公式ページを直接確認。
+
+- [Litsl](https://www.litsl.net/)：参加手順とDiscordのコミュニティ案内を別の節に置いている。リテ鯖でもヒーローの入口を絞り、交流の案内はページ下部に常設する。
+- [Viva!生活鯖](https://www.viva-seikatsu.online/)：採集・お金・ショップ・保護・コマンドを用途別に案内している。リテ鯖でも詳しい操作はWikiで見つけられる構造を維持する。掲載仕様は流用しない。
+
+最新ユーザー指示によりDiscord埋め込みは廃止。短い交流の案内と通常の参加リンクを置く。
 
 ## 新しい配置
 
@@ -29,7 +38,7 @@
 5. NEWSを日付・分類・タイトルで読み取れる一覧に。
 6. BlueMapへの案内。
 7. 参加前のFAQ。
-8. Discordへの案内（任意で埋め込みを表示）。Xは通常リンクのみ。
+8. Discordへの短い案内と参加リンク。Xは通常リンクのみ。
 9. 共通フッターと広告。
 
 Wikiの入口も初参加と日々の操作に分ける。記事URLや既存の操作機能を維持する。

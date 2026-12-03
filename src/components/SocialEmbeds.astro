@@ -4,28 +4,6 @@ import { site } from '../data/site';
 <section class="section community-section" id="community" aria-labelledby="community-title">
   <div class="shell community-layout">
     <div><p class="eyebrow">ゲームの外でも</p><h2 id="community-title">続きは、Discordで。</h2><p>参加の相談も、遊んだ日のひと言も。</p></div>
-    <div>
-      <div class="community-links"><a class="primary-button" href={site.discord}>Discordに参加</a><a href={site.x}>X · @litemoa</a></div>
-      <details class="external-panel" data-community-panel>
-        <summary>Discordの埋め込みを表示</summary>
-        <p>開くとDiscordに接続します。表示されない場合は上のリンクから確認できます。</p>
-        <div data-discord-content></div>
-        <noscript><p>埋め込みの読み込みにはJavaScriptが必要です。</p></noscript>
-      </details>
-    </div>
+    <div class="community-links"><a class="primary-button" href={site.discord}>Discordに参加</a></div>
   </div>
 </section>
-<script>
-  document.querySelectorAll<HTMLDetailsElement>('[data-community-panel]').forEach((panel) => {
-    panel.addEventListener('toggle', () => {
-      if (!panel.open || panel.dataset.loaded) return;
-      panel.dataset.loaded = 'true';
-      const theme = document.documentElement.dataset.theme === 'light' ? 'light' : 'dark';
-      const discord = document.createElement('iframe');
-      discord.src = `https://discord.com/widget?id=1320711247301316628&theme=${theme}`;
-      discord.title = 'Litemoa Server Discord'; discord.width = '350'; discord.height = '500';
-      discord.setAttribute('sandbox', 'allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts');
-      panel.querySelector('[data-discord-content]')?.append(discord);
-    });
-  });
-</script>
