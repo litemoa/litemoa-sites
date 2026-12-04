@@ -1,0 +1,39 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import { staff } from '../data/staff';
+import { site } from '../data/site';
+---
+<SiteLayout title="スタッフ紹介" description="リテ鯖の運営スタッフ紹介。" noindex={staff.length === 0}>
+  <section class="staff-page">
+    <div class="shell staff-content">
+      <header class="page-heading"><h1>スタッフ紹介</h1></header>
+      {staff.length ? (
+        <ul class="staff-list" role="list">
+          {staff.map(member => (
+            <li class:list={['staff-member', { 'staff-owner': member.role === '鯖主' }]}>
+              <div class="staff-identity">
+                <p class="staff-role">{member.role}</p>
+                <h2>{member.name}</h2>
+                {member.handle && <p class="staff-handle">{member.handle}</p>}
+              </div>
+              {(member.introduction || !!member.links?.length) && (
+                <div class="staff-details">
+                  {member.introduction && <p>{member.introduction}</p>}
+                  {!!member.links?.length && (
+                    <ul class="staff-links" role="list" aria-label={`${member.name}のリンク`}>
+                      {member.links.map(link => <li><a href={link.href}>{link.label}</a></li>)}
+                    </ul>
+                  )}
+                </div>
+              )}
+            </li>
+          ))}
+        </ul>
+      ) : <p class="staff-pending">スタッフの紹介は準備中です。</p>}
+      <div class="staff-contact">
+        <h2>運営へのお問い合わせ</h2>
+        <a href={site.discord}>公式Discordで相談する</a>
+      </div>
+    </div>
+  </section>
+</SiteLayout>

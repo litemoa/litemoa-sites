@@ -12,6 +12,7 @@
 | 文脈 | 資料 |
 | --- | --- |
 | 目的・作業範囲・ユーザーの意図 | [project-context.md](project-context.md) |
+| スタッフ紹介の追加・公開準備 | [staff.md](staff.md) |
 | URL・ファイル構成・共通部品・検索 | [architecture.md](architecture.md) |
 | デザイン・文体・導線の方針 | [design-and-content.md](design-and-content.md) |
 | 調査先・再設計への反映・画像の出所 | [research-and-redesign.md](research-and-redesign.md) |
