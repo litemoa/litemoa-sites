@@ -43,12 +43,13 @@ main:focus { outline: none; }
 .story-label { display: inline-block; color: var(--accent); font-size: .875rem; margin-bottom: 1rem; }
 .home-stories h3 { font-size: 1.5rem; font-family: var(--font-heading); }
 .home-stories p { color: var(--muted); margin-bottom: 0; }
-.home-news { background: var(--surface-2); }
+.home-news { background: var(--surface); border-block: 1px solid var(--line); }
 .home-news-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 3rem; }
 .text-link { display: inline-flex; align-items: center; min-height: 2.75rem; font-size: .875rem; }
 .news-list { border-top: 1px solid var(--line); }
 .news-row { display: grid; grid-template-columns: 7rem 1fr; gap: .35rem 1rem; padding: 1.5rem .25rem; border-bottom: 1px solid var(--line); color: var(--text); text-decoration: none; }
-.news-row:hover strong { text-decoration: underline; text-underline-offset: .2em; }
+.news-row:is(:hover, :focus-visible) { background: var(--surface-2); }
+.news-row:is(:hover, :focus-visible) strong { text-decoration: underline; text-underline-offset: .2em; }
 .news-row time { font-size: .875rem; color: var(--muted); }
 .news-category { color: var(--accent); font-size: .875rem; }
 .news-row strong { grid-column: 1 / -1; min-width: 0; overflow-wrap: anywhere; font-weight: 600; }
@@ -62,9 +63,15 @@ main:focus { outline: none; }
 .questions-list details { border-top: 1px solid var(--line); }
 .questions-list details:last-child { border-bottom: 1px solid var(--line); }
 .questions-list summary { padding: 1.25rem .25rem; min-height: 2.75rem; font-weight: 600; }
+.questions-list summary:hover, .questions-list details[open] > summary { color: var(--accent); }
 .questions-list details p { padding: 0 .25rem 1.25rem; color: var(--muted); margin: 0; }
 .questions-list code { overflow-wrap: anywhere; }
-.community-section { background: var(--accent-low); }
+.community-section { background: var(--bg); }
+.community-section .community-layout {
+  padding: clamp(1.25rem, 4vw, 2.75rem);
+  background: var(--accent-low);
+  border-inline-start: .25rem solid var(--accent);
+}
 .staff-page { padding-block: 4rem; min-height: 50svh; }
 .staff-content { max-width: 58rem; }
 .staff-list { list-style: none; padding: 0; margin: 0; }

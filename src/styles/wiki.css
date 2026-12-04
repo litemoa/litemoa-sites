@@ -37,7 +37,7 @@ header.header { border-bottom: 1px solid var(--line); box-shadow: none; padding-
 .sidebar-content a[aria-current='page'], .sidebar-content a[aria-current='page']:hover, .sidebar-content a[aria-current='page']:focus { color: var(--accent); background: var(--accent-low); border-inline-start: 3px solid var(--accent); border-radius: var(--radius); font-weight: 700; }
 .sl-markdown-content { font-size: 1rem; line-height: 1.85; }
 .sidebar-content a { min-height: 2.5rem; display: flex; align-items: center; line-height: 1.5; padding-block: .5rem; }
-.sidebar-content a:hover { background: var(--surface-2); color: var(--text); }
+.sidebar-content a:not([aria-current='page']):hover { background: var(--surface-2); color: var(--text); }
 .sidebar-content a:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px; }
 .wiki-topics { margin-block: 1.5rem 2rem; padding-block: 1rem; border-block: 1px solid var(--line); }
 .wiki-topics > p { margin: 0 0 .5rem; font-weight: 700; font-size: .875rem; color: var(--muted); }
@@ -64,7 +64,7 @@ header.header { border-bottom: 1px solid var(--line); box-shadow: none; padding-
 .sl-markdown-content h3 { font-size: 1.25rem; }
 .sl-markdown-content table { display: block; width: 100%; overflow-x: auto; border-collapse: collapse; }
 .sl-markdown-content th, .sl-markdown-content td { min-width: 8rem; padding: .75rem; border: 1px solid var(--line); }
-.sl-markdown-content th { background: var(--accent-low); color: var(--text); }
+.sl-markdown-content th { background: var(--surface-2); color: var(--text); }
 .command-table { max-width: 100%; overflow-x: auto; margin-block: 1.5rem; }
 .sl-markdown-content .command-table table { display: table; overflow: visible; width: 100%; margin: 0; }
 .sl-markdown-content code { overflow-wrap: anywhere; }
