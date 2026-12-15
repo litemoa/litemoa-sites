@@ -43,3 +43,4 @@
 ## 未確認
 
 建築可能なワールド・区画、本番の料金・上限・待機時間・死亡時損失設定、実サーバー／統合版端末での操作試験。ソースの初期値で穴埋めしない。外部サービスのログ保持期間を運営管理の保持方針と同一視しない。
+2026-12-15追記：LiteCore・LiteFriends・LiteRanking・LiteTags・LiteDesk・LiteUnique・LiteGraves・LiteMinigamesの一般向け操作を、手元のコマンド定義やREADME、関連実装からWikiへ反映。新しい機能の本番導入状況は未確認。

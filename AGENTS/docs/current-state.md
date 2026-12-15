@@ -8,6 +8,8 @@
 
 ## 完了したローカル作業
 
+- 2026-12-15：Wikiのコマンド一覧と遊び方にLiteCore・LiteFriends・LiteRanking・LiteTags・LiteDesk・LiteUnique・LiteGravesの一般機能を反映。追加機能の本番導入・設定は未確認。
+
 - トップ下部のDiscordと公式SNSは、共通のページ背景に見出しを揃えて配置。
 
 - 2026-12-05：トップ下部にコミュニティ欄を追加。Discordと公式Wiki・X・YouTubeのリンク集を並べ、スマホでは縦に配置。Discord埋め込みは押したときだけ生成し、ポリシーも更新。
@@ -95,3 +97,4 @@
 フッターをページ背景に揃え、ヒーロー専用の配色から切り離した。Discord案内はアクセント背景を使う。
 2026-12-05：コミュニティ欄のDiscord埋め込みを常設し、Discord参加・X・YouTubeを公式SNS欄にまとめた。
 トップ下部の総見出し「コミュニティ」を省き、Discord・公式SNSを直接表示。
+公開Wikiから権限ノードや実装・依存関係の説明を外し、ゲーム内の手順と利用条件を掲載。確認根拠は server-facts.md を参照。

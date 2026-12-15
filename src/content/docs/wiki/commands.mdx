@@ -9,9 +9,7 @@ import WikiTopics from '../../../components/WikiTopics.astro';
 
 <WikiTopics commands />
 
-2026年10月18日時点のプラグインソースを確認した一覧です。運営から導入済みと確認していますが、実サーバーでの操作試験は未実施です。権限・本番設定・現在地によって使用できない場合があります。
-
-`<名前>` は必須、`[名前]` は省略可能です。山括弧・角括弧そのものは入力しません。使用例の `PlayerName` は実際のプレイヤー名に置き換えてください。以下の基本権限はソースの初期値では一般プレイヤーに許可されています。
+`<名前>` は必須、`[名前]` は省略可能です。山括弧・角括弧そのものは入力しません。使用例の `PlayerName` は実際のプレイヤー名に置き換えてください。
 
 ## メニュー・ワールド移動
 
@@ -19,11 +17,12 @@ import WikiTopics from '../../../components/WikiTopics.astro';
 
 <div class="command-table" role="region" aria-label="メニューとワールド移動のコマンド表" tabindex="0">
 
-| 用途 | 構文 | 使用例 | 利用条件・権限 |
+| 用途 | 構文 | 使用例 | 利用条件 |
 | --- | --- | --- | --- |
-| メニューを開く | `/menu` | `/menu` | `menu.use` |
-| スマホを受け取る | `/phone` | `/phone` | `menu.phone`。空きがなければ足元に落ちます |
-| ワールド移動 | `/worldwarp <行き先> [lastまたはspawn]` | `/worldwarp lobby spawn` | `menu.worldwarp`。行き先ワールドが利用可能なこと |
+| メニューを開く | `/menu` | `/menu` | — |
+| スマホを受け取る | `/phone` | `/phone` | 空きがなければ足元に落ちます |
+| 現在のワールド名を確認 | `/litecore world` | `/litecore world` | — |
+| ワールド移動 | `/worldwarp <行き先> [lastまたはspawn]` | `/worldwarp lobby spawn` | 行き先ワールドが利用可能なこと |
 
 </div>
 
@@ -35,19 +34,19 @@ import WikiTopics from '../../../components/WikiTopics.astro';
 
 <div class="command-table" role="region" aria-label="ショップのコマンド表" tabindex="0">
 
-| 用途 | 構文 | 使用例 | 利用条件・権限 |
+| 用途 | 構文 | 使用例 | 利用条件 |
 | --- | --- | --- | --- |
-| ショップ画面 | `/shop` | `/shop` | `shop.use` |
-| 自分の店を作る | `/chestshop <販売価格> <買取価格>` | `/chestshop 100 50` | `chestshop.create`。商品を持ち、対応する容器を見る |
+| ショップ画面 | `/shop` | `/shop` | — |
+| 自分の店を作る | `/chestshop <販売価格> <買取価格>` | `/chestshop 100 50` | 商品を持ち、対応する容器を見る |
 
 </div>
 
-`/cshop` は `/chestshop` の別名です。価格は店主から見た値で、0の側は取引無効、両方0は不可。既存店での取引には `chestshop.use` が必要です。
-所持金確認・送金は `/menu` から行えます。未確認の経済プラグイン用コマンドは掲載していません。
+`/cshop` は `/chestshop` の別名です。価格は店主から見た値で、0の側は取引無効、両方0は不可。
+所持金確認・送金は `/menu` から行えます。
 
 ## 土地保護
 
-[土地と持ち物を守る](/wiki/play/#土地と持ち物を守る)。共通権限は `land.use`。所有者・編集権限・残高・範囲制限の確認も受けます。
+[土地と持ち物を守る](/wiki/play/#土地と持ち物を守る)。所有者・編集権限・残高・範囲制限の確認も受けます。
 
 <div class="command-table" role="region" aria-label="土地保護のコマンド表" tabindex="0">
 
@@ -78,7 +77,7 @@ import WikiTopics from '../../../components/WikiTopics.astro';
 
 ## 容器・ドアなどの個別ロック
 
-共通権限は `litelock.use`。保護されたブロックや看板を見て実行し、所有者など管理できる人に限ります。
+保護されたブロックや看板を見て実行し、所有者など管理できる人に限ります。
 
 <div class="command-table" role="region" aria-label="個別ロックのコマンド表" tabindex="0">
 
@@ -93,22 +92,22 @@ import WikiTopics from '../../../components/WikiTopics.astro';
 
 ## Home・移動申請
 
-[Home・ワープ・移動申請の使い方](/wiki/play/#homeワープ移動申請)。共通して `litetravel.use` が必要です。
+[Home・ワープ・移動申請の使い方](/wiki/play/#homeワープ移動申請)。
 
 <div class="command-table" role="region" aria-label="Homeと移動申請のコマンド表" tabindex="0">
 
-| 用途 | 構文 | 使用例 | 追加の権限・条件 |
+| 用途 | 構文 | 使用例 | 利用条件 |
 | --- | --- | --- | --- |
 | 移動メニュー | `/travel` | `/travel` | `/tpmenu`、`/litetravel` も可 |
 | 操作ヘルプ | `/travel help` | `/travel help` | 移動機能の案内を表示 |
-| 相手へ移動申請 | `/tpa [名前]` | `/tpa PlayerName` | `litetravel.tpa`。省略時は選択画面 |
-| 相手を呼ぶ申請 | `/tpahere [名前]` | `/tpahere PlayerName` | `litetravel.tpa` |
+| 相手へ移動申請 | `/tpa [名前]` | `/tpa PlayerName` | 省略時は選択画面 |
+| 相手を呼ぶ申請 | `/tpahere [名前]` | `/tpahere PlayerName` | — |
 | 承認・拒否 | `/tpaccept [名前]`、`/tpdeny [名前]` | `/tpaccept PlayerName` | 有効な申請を受信していること |
-| 送信した申請の取消 | `/tpcancel` | `/tpcancel` | `litetravel.tpa` |
+| 送信した申請の取消 | `/tpcancel` | `/tpcancel` | — |
 | 申請一覧 | `/travel requests` | `/travel requests` | 自分の申請を確認 |
-| Home登録 | `/sethome [ID]` | `/sethome base` | `litetravel.sethome` と `litetravel.home`。省略時のIDは `home` |
-| Homeへ移動 | `/home [ID]` | `/home base` | `litetravel.home`。省略時は `home`、なければ一覧 |
-| Home一覧 | `/homes` | `/homes` | `litetravel.home` |
+| Home登録 | `/sethome [ID]` | `/sethome base` | 省略時のIDは `home` |
+| Homeへ移動 | `/home [ID]` | `/home base` | 省略時は `home`、なければ一覧 |
+| Home一覧 | `/homes` | `/homes` | — |
 | Home削除確認 | `/delhome [ID]` | `/delhome base` | 自分のHome。省略時のIDは `home` |
 
 </div>
@@ -119,7 +118,7 @@ HomeのIDは半角英数字で1〜24文字です。スポットのIDは半角英
 
 ## ワープスポット
 
-共通して `litetravel.use`、閲覧・移動には `litetravel.spot.use`、作成には `litetravel.spot.create` が必要です。編集操作は所有者などに限られます。**新規作成時は公開される実装です。** 非公開の拠点にはHomeを使ってください。
+編集操作は所有者などに限られます。**新規作成時は公開されます。** 非公開の拠点にはHomeを使ってください。
 
 <div class="command-table" role="region" aria-label="ワープスポットのコマンド表" tabindex="0">
 
@@ -141,3 +140,32 @@ HomeのIDは半角英数字で1〜24文字です。スポットのIDは半角英
 
 IDと表示名は別です。上の例はどちらも `shop` として登録した場合です。`/warpspot` はID、`/spot go` と `/spot favorite` は所有者と表示名で探します。移動先を特定できない場合は、公開一覧から選んでください。
 
+
+## フレンド
+
+[フレンドの使い方](/wiki/play/#フレンドと遊ぶ)。`/litefriends` は `/friend` の別名です。
+
+- `/friend` でメニュー、`/friend list` で一覧、`/friend requests` で受信申請を開きます。
+- `/friend add PlayerName` で申請し、受け取った側は `/friend accept PlayerName` または `/friend deny PlayerName` で承認・拒否できます。
+- `/friend tp PlayerName` でフレンドへの移動を予約し、`/friend cancel` で待機を取り消します。
+- `/friend remove PlayerName` で解除の確認画面を開きます。
+
+## ランキングと称号
+
+- `/ranking` で月間の採掘ランキングを開きます。例は `/ranking money`（所持金）、`/ranking income all`（累計の稼ぎ）、`/ranking farming month`（今月の農業）、`/ranking fishing all`（累計の釣り）です。
+- `/accountstatus` または `/ranking status` で自分のアカウントステータスを開きます。
+- `/tags`（別名 `/ltag`）で称号メニュー、`/tags shop` でショップを開きます。
+- `/tags owned` で所持称号を開き、`/tags clear` で称号を外します。`/tags ownedcolors` で所持色を開き、`/tags resetcolor` で色を解除します。
+
+## 通報と問い合わせ
+
+- `/report [プレイヤー]` は通報、`/bugreport` は不具合報告、`/contact`（別名 `/support`）はお問い合わせです。
+- `/myreports`、`/mybugs`、`/mysupport` で、それぞれ自分の送信履歴を確認できます。
+
+## カスタムアイテム
+
+`/liteunique`（別名 `/lu`）を実行すると、メインハンドに持っているスタック全体に自分の識別情報が付きます。付けたい分だけを手に持ってから実行してください。
+
+## ミニゲーム
+
+ミニゲームが利用できる場所では、専用NPCからハイ＆ロー・ポーカー・バカラ・簡易麻雀の画面を開けます。スロットは設置済みの専用看板を右クリックします。ハイ＆ローの入口は `/highlow`（別名 `/hl`）です。利用できるゲームや設置場所はサーバー内で確認してください。
